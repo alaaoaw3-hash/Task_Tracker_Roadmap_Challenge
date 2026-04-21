@@ -1,0 +1,14 @@
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\obj\Debug\net10.0\Task_Tracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\obj\Debug\net10.0\Task_Tracker.AssemblyInfoInputs.cache
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\obj\Debug\net10.0\Task_Tracker.AssemblyInfo.cs
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\obj\Debug\net10.0\Task_Tracker.csproj.CoreCompileInputs.cache
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\bin\Debug\net10.0\Task_Tracker.exe
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\bin\Debug\net10.0\Task_Tracker.deps.json
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\bin\Debug\net10.0\Task_Tracker.runtimeconfig.json
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\bin\Debug\net10.0\Task_Tracker.dll
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\bin\Debug\net10.0\Task_Tracker.pdb
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\obj\Debug\net10.0\Task_Tracker.dll
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\obj\Debug\net10.0\refint\Task_Tracker.dll
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\obj\Debug\net10.0\Task_Tracker.pdb
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\obj\Debug\net10.0\Task_Tracker.genruntimeconfig.cache
+C:\Users\Alaa\Desktop\Coding2\Backend_Projects\Task_Tracker\obj\Debug\net10.0\ref\Task_Tracker.dll
